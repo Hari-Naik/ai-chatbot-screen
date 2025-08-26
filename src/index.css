@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@theme {
+  --shadow-custom: 10px 0px 1px #171a1f12, 10px 10px 2px #171a1f1f;
+}
